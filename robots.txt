@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://shaikalthaf7060.github.io/fast-speed-checker/sitemap.xml
